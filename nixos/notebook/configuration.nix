@@ -157,6 +157,7 @@
     fuzzel     # menu de programas padrao do niri
     git        # controle de versao
     gh         # GitHub pelo terminal
+    kitty      # terminal (igual ao desktop)
   ];
 
   system.stateVersion = "26.05"; # Did you read the comment?
