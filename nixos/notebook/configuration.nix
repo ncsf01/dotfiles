@@ -167,6 +167,9 @@
     nerd-fonts.fira-code       # pra comparar
   ];
 
+  # zram: memoria extra comprimida dentro da RAM
+  zramSwap.enable = true;
+
   system.stateVersion = "26.05"; # Did you read the comment?
 
 }
