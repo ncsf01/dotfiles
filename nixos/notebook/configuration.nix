@@ -160,6 +160,13 @@
     kitty      # terminal (igual ao desktop)
   ];
 
+  # Fontes
+  fonts.packages = with pkgs; [
+    inter                      # fonte do sistema
+    nerd-fonts.jetbrains-mono  # fonte do terminal (com icones)
+    nerd-fonts.fira-code       # pra comparar
+  ];
+
   system.stateVersion = "26.05"; # Did you read the comment?
 
 }
