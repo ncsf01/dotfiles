@@ -158,6 +158,7 @@
     git        # controle de versao
     gh         # GitHub pelo terminal
     kitty      # terminal (igual ao desktop)
+    nodejs     # Node.js (LTS) + npm
   ];
 
   # Fontes
@@ -165,6 +166,8 @@
     inter                      # fonte do sistema
     nerd-fonts.jetbrains-mono  # fonte do terminal (com icones)
     nerd-fonts.fira-code       # pra comparar
+    atkinson-hyperlegible-next # fonte de leitura facil
+    lexend                     # fonte de leitura facil
   ];
 
   # zram: memoria extra comprimida dentro da RAM
