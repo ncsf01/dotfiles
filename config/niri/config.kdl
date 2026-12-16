@@ -647,3 +647,9 @@ blur {
     noise 0.0117
     saturation 1.2
 }
+
+// Notificacoes da Steam no canto superior direito
+window-rule {
+    match app-id="steam" title=r#"^notificationtoast_\d+$"#
+    default-floating-position x=10 y=10 relative-to="top-right"
+}

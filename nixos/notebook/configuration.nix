@@ -89,7 +89,7 @@
   users.users."nicolascsf" = {
     isNormalUser = true;
     description = "Nicolas Cesar Silva Ferreira";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "docker" ];
     packages = with pkgs; [
     #  thunderbird
     ];
@@ -153,6 +153,7 @@
   programs.niri.enable = true;
   programs.dms-shell.enable = true;
   programs.steam.enable = true;  # Steam (com as pecas extras pros jogos)
+  virtualisation.docker.enable = true;  # Docker
   environment.systemPackages = with pkgs; [
     alacritty  # terminal padrao do niri
     fuzzel     # menu de programas padrao do niri
@@ -163,6 +164,7 @@
     discord    # chat
     nemo       # gerenciador de arquivos (do Cinnamon)
     xwayland-satellite  # deixa programas antigos (X11) rodarem no niri, ex.: Steam
+    vscodium   # editor de codigo (VS Code sem a parte da Microsoft)
   ];
 
   # Fontes
