@@ -152,6 +152,7 @@
   # Niri + DankMaterialShell
   programs.niri.enable = true;
   programs.dms-shell.enable = true;
+  programs.steam.enable = true;  # Steam (com as pecas extras pros jogos)
   environment.systemPackages = with pkgs; [
     alacritty  # terminal padrao do niri
     fuzzel     # menu de programas padrao do niri
@@ -159,6 +160,9 @@
     gh         # GitHub pelo terminal
     kitty      # terminal (igual ao desktop)
     nodejs     # Node.js (LTS) + npm
+    discord    # chat
+    nemo       # gerenciador de arquivos (do Cinnamon)
+    xwayland-satellite  # deixa programas antigos (X11) rodarem no niri, ex.: Steam
   ];
 
   # Fontes
