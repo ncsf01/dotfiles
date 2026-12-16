@@ -653,3 +653,13 @@ window-rule {
     match app-id="steam" title=r#"^notificationtoast_\d+$"#
     default-floating-position x=10 y=10 relative-to="top-right"
 }
+
+// Le as configuracoes que o DMS gera (pasta dms/)
+include optional=true "dms/colors.kdl"
+include optional=true "dms/layout.kdl"
+include optional=true "dms/alttab.kdl"
+include optional=true "dms/wpblur.kdl"
+include optional=true "dms/outputs.kdl"
+include optional=true "dms/cursor.kdl"
+include optional=true "dms/windowrules.kdl"
+include optional=true "dms/binds.kdl"
