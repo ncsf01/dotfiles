@@ -55,7 +55,15 @@
   services.xserver.enable = true;
 
   # Enable the XFCE Desktop Environment.
-  services.xserver.displayManager.lightdm.enable = true;
+  services.xserver.displayManager.lightdm.enable = false;  # trocado pelo dms-greeter
+
+  # Tela de login do DMS (igual a tela de bloqueio)
+  services.displayManager.dms-greeter = {
+    enable = true;
+    compositor.name = "niri";
+    configHome = "/home/nicolascsf";  # usa o mesmo tema do meu DMS
+    logs.save = true;                 # guarda log em /tmp, se der problema
+  };
   services.xserver.desktopManager.xfce.enable = true;
 
   # Configure keymap in X11
